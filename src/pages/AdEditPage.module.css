@@ -1,0 +1,430 @@
+.page {
+  min-height: 100vh;
+  background: #fff;
+}
+
+.content {
+  width: min(100%, 1880px);
+  margin: 0 auto;
+  padding: 36px 44px 52px;
+}
+
+.stateCard {
+  padding: 24px 28px;
+  color: #38353d;
+  background: #fff;
+  border: 1px solid #ebe7ef;
+  border-radius: 18px;
+}
+
+.title {
+  margin: 0 0 34px;
+  font-size: clamp(2.5rem, 3vw, 4rem);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.05em;
+  color: #252329;
+}
+
+.section {
+  display: grid;
+  gap: 18px;
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #242227;
+}
+
+.separator {
+  height: 1px;
+  margin: 28px 0;
+  background: #ebe7ec;
+}
+
+.fieldBlock {
+  width: min(100%, 660px);
+}
+
+.fieldLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #2d2a31;
+}
+
+.fieldLabelRequired::before {
+  content: '*';
+  color: #ff5656;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 26px;
+  align-items: end;
+}
+
+.inputWrap,
+.selectWrap,
+.textareaWrap {
+  position: relative;
+  width: min(100%, 660px);
+}
+
+.input,
+.select,
+.textarea {
+  width: 100%;
+  font: inherit;
+  color: #2a282e;
+  background: #fff;
+  border: 1px solid #d9d5dc;
+  border-radius: 14px;
+  outline: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.input,
+.select {
+  min-height: 48px;
+  padding: 0 44px 0 16px;
+}
+
+.textarea {
+  min-height: 108px;
+  padding: 14px 16px;
+  resize: vertical;
+}
+
+.select {
+  cursor: pointer;
+  appearance: none;
+  background:
+    linear-gradient(45deg, transparent 50%, #c4c0c8 50%) calc(100% - 24px)
+      calc(50% - 4px) / 8px 8px no-repeat,
+    linear-gradient(135deg, #c4c0c8 50%, transparent 50%) calc(100% - 18px)
+      calc(50% - 4px) / 8px 8px no-repeat,
+    #fff;
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: #c0bcc4;
+}
+
+.input:focus,
+.select:focus,
+.textarea:focus {
+  border-color: #40a2ff;
+  box-shadow: 0 0 0 3px rgba(64, 162, 255, 0.14);
+}
+
+.inputInvalid,
+.selectInvalid {
+  border-color: #ffad42;
+  box-shadow: 0 0 0 1px rgba(255, 173, 66, 0.15);
+}
+
+.clearButton {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  color: #fff;
+  cursor: pointer;
+  background: #c5c5c7;
+  border: 0;
+  border-radius: 999px;
+  transform: translateY(-50%);
+}
+
+.clearButton::before,
+.clearButton::after {
+  position: absolute;
+  width: 8px;
+  height: 1.5px;
+  content: '';
+  background: currentColor;
+}
+
+.clearButton::before {
+  transform: rotate(45deg);
+}
+
+.clearButton::after {
+  transform: rotate(-45deg);
+}
+
+.actionButton,
+.ghostButton,
+.primaryButton,
+.secondaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 18px;
+  font: inherit;
+  font-size: 1rem;
+  border: 0;
+  border-radius: 14px;
+}
+
+.actionButton:disabled,
+.ghostButton:disabled,
+.primaryButton:disabled,
+.secondaryButton:disabled,
+.applyButton:disabled,
+.dismissButton:disabled,
+.clearButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.62;
+  box-shadow: none;
+}
+
+.actionButton,
+.ghostButton {
+  color: #ffa135;
+  background: #fdf0df;
+}
+
+.buttonIcon {
+  position: relative;
+  width: 18px;
+  height: 18px;
+  margin-right: 10px;
+}
+
+.buttonIcon::before {
+  position: absolute;
+  top: 1px;
+  left: 4px;
+  width: 10px;
+  height: 10px;
+  content: '';
+  border: 2px solid currentColor;
+  border-bottom-color: transparent;
+  border-radius: 999px;
+}
+
+.buttonIcon::after {
+  position: absolute;
+  right: 1px;
+  bottom: 2px;
+  width: 2px;
+  height: 6px;
+  content: '';
+  background: currentColor;
+  border-radius: 999px;
+}
+
+.descriptionFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+.aiSuggestion {
+  display: grid;
+  gap: 14px;
+  width: min(100%, 980px);
+  margin-top: 18px;
+  padding: 18px 20px;
+  background: #fff8ee;
+  border: 1px solid #ffe0b3;
+  border-radius: 18px;
+}
+
+.aiSuggestionBody {
+  display: grid;
+  gap: 8px;
+}
+
+.aiSuggestionTitle {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #7f531a;
+}
+
+.aiSuggestionValue {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #2b292f;
+}
+
+.aiSuggestionText {
+  color: #4e4a53;
+  line-height: 1.45;
+  white-space: pre-wrap;
+}
+
+.aiSuggestionCompare {
+  display: grid;
+  gap: 16px;
+  width: min(100%, 1180px);
+  margin-top: 18px;
+  padding: 18px 20px;
+  background: #fff8ee;
+  border: 1px solid #ffe0b3;
+  border-radius: 18px;
+}
+
+.aiSuggestionHeader {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.compareGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.compareCard,
+.compareCardActive {
+  display: grid;
+  gap: 10px;
+  min-height: 180px;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.compareCard {
+  background: #ffffff;
+  border: 1px solid #ece7de;
+}
+
+.compareCardActive {
+  background: #fff3df;
+  border: 1px solid #ffd49a;
+}
+
+.compareLabel {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #8a6a3f;
+}
+
+.diffText {
+  color: #4e4a53;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.diffSame {
+  color: inherit;
+}
+
+.diffRemoved {
+  color: #9a4d56;
+  background: #ffe5e8;
+  border-radius: 6px;
+}
+
+.diffAdded {
+  color: #2d6c4b;
+  background: #dcf7e6;
+  border-radius: 6px;
+}
+
+.aiSuggestionActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.applyButton,
+.dismissButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  padding: 0 16px;
+  font: inherit;
+  border: 0;
+  border-radius: 12px;
+}
+
+.applyButton {
+  color: #fff;
+  background: #2f95ff;
+}
+
+.dismissButton {
+  color: #6f6a73;
+  background: #efedf1;
+}
+
+.counter {
+  margin-left: auto;
+  color: #c0bcc4;
+  font-size: 0.92rem;
+}
+
+.actions {
+  display: flex;
+  gap: 14px;
+  margin-top: 38px;
+}
+
+.primaryButton {
+  color: #fff;
+  background: #2f95ff;
+  box-shadow: 0 12px 24px rgba(47, 149, 255, 0.18);
+}
+
+.secondaryButton {
+  color: #57535b;
+  background: #d8d7db;
+}
+
+@media (max-width: 720px) {
+  .content {
+    padding: 24px 16px 36px;
+  }
+
+  .fieldBlock,
+  .inputWrap,
+  .selectWrap,
+  .textareaWrap {
+    width: 100%;
+  }
+
+  .descriptionFooter,
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .aiSuggestionHeader,
+  .aiSuggestionActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .compareGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .counter {
+    margin-left: 0;
+  }
+}
